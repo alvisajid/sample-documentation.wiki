@@ -1,4 +1,4 @@
-# Learn how to write software documentation
+# Learn how to write Software Documentation
 
 | Column 1 | Column 2 | Column 3 | Column 4 |
 -- | -- |-- | -- |
